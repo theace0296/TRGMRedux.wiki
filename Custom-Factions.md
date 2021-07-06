@@ -37,10 +37,26 @@ After:
 TRGM_VAR_EastUnarmedCars  =  ["O_MRAP_02_gmg_F", "O_MRAP_02_F", "O_G_Offroad_01_F", "O_Truck_02_transport_F"]; publicVariable "TRGM_VAR_EastUnarmedCars";
 ```
 
-3. Lastly, to use the custom vehicles in your mission, set the mission parameter "Enable Custom X Faction Vehicles" to "Enabled". Where 'X' is a placeholder for the side you want to have the custom vehicles set for. 
+3. Lastly, to use the custom vehicles in your mission, set the mission parameter "Enable Custom X Faction Vehicles" to "Enabled". Where "X" is a placeholder for the side you want to have the custom vehicles set for. 
 
 ***
 
 # Loadouts
 
-TBD...
+The loadout files for each side are arranged in a config where each config entry corresponds to a class of soldier. The config entries conform to the (Unit Loadout Array)[https://community.bistudio.com/wiki/Unit_Loadout_Array] standard. And as such, can easily be generated in-game. To set a loadout for a unit class, the easiest method is to run the [getUnitLoadout](https://community.bistudio.com/wiki/getUnitLoadout) command in the Debug Console. The output can be copied from the Debug Console and pasted into the config file. 
+
+To get the loadout from a specific unit (this example will use the player), do the following:
+
+1. Open the Editor on any map and place down a unit. In the unit's init box, paste the following:
+```
+_this addAction ["Arsenal", {["Open", true] spawn BIS_fnc_arsenal;}];
+```
+2. Customize your loadout using the Arsenal (if desired).
+3. Pause the game to bring up the Debug Console. 
+4. In the Debug Console, paste the following into the "Execute" box:
+```
+getUnitLoadout [player, true];
+```
+5. Press the "Local Exec" button.
+6. The loadout will appear in the execution result field (the box right above the "Local Exec" button) of the Debug Console. Copy the result.
+7. Paste the result into the "CustomXLoadouts.hpp". Where "X" is a placeholder for the side you want to have the custom loadouts set for. 
