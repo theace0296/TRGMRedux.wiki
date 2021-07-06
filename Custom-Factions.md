@@ -43,7 +43,7 @@ TRGM_VAR_EastUnarmedCars  =  ["O_MRAP_02_gmg_F", "O_MRAP_02_F", "O_G_Offroad_01_
 
 # Loadouts
 
-The loadout files for each side are arranged in a config where each config entry corresponds to a class of soldier. The config entries conform to the (Unit Loadout Array)[https://community.bistudio.com/wiki/Unit_Loadout_Array] standard. And as such, can easily be generated in-game. To set a loadout for a unit class, the easiest method is to run the [getUnitLoadout](https://community.bistudio.com/wiki/getUnitLoadout) command in the Debug Console. The output can be copied from the Debug Console and pasted into the config file. 
+The loadout files for each side are arranged in a config where each config entry corresponds to a class of soldier. The config entries conform to the (Unit Loadout Array)[https://community.bistudio.com/wiki/Unit_Loadout_Array] standard. And as such, can easily be generated in-game. To set a loadout for a unit class, the easiest method is to run the [getUnitLoadout](https://community.bistudio.com/wiki/getUnitLoadout) command in the [Debug Console](https://community.bistudio.com/wiki/Arma_3:_Debug_Console). The output can be copied from the Debug Console and pasted into the config file. 
 
 To get the loadout from a specific unit (this example will use the player), do the following:
 
@@ -52,7 +52,7 @@ To get the loadout from a specific unit (this example will use the player), do t
 _this addAction ["Arsenal", {["Open", true] spawn BIS_fnc_arsenal;}];
 ```
 2. Customize your loadout using the Arsenal (if desired).
-3. Pause the game to bring up the Debug Console. 
+3. Pause the game to bring up the [Debug Console](https://community.bistudio.com/wiki/Arma_3:_Debug_Console). 
 4. In the Debug Console, paste the following into the "Execute" box:
 ```
 getUnitLoadout [player, true];
