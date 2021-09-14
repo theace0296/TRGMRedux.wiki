@@ -1,0 +1,3 @@
+In the [Custom Campaign Objectives](https://github.com/theace0296/TRGMRedux/blob/main/CustomMission/CustomCampaignObjectives.sqf) file, you can exclude specific objective types from appearing during a campaign. For example, if you wanted to exclude the "Hack Data" mission from appearing during a campaign, you would change the line `// TRGM_VAR_MainObjectivesToExcludeFromCampaign pushBack 1;  // Hack Data` to be `TRGM_VAR_MainObjectivesToExcludeFromCampaign pushBack 1;  // Hack Data`. (Note the removal of the '//' at the beginning of the line. 
+
+Then, to apply your exclusions, in the mission parameters, you would set the "Enable custom exclusions for campaign main objectives." parameter to be "Enabled."
