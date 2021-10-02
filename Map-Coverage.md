@@ -1,25 +1,26 @@
-|                  Map                   | Filled | Empty |
-|----------------------------------------|--------|-------|
+|                  Map                   | Filled | Empty | 
+|----------------------------------------|--------|-------| 
 |             Altis (altis)              |   ✔    |   ✔    |
-|       Archipelago (archipelago)        |   ❌   |   ✔    |
-|         Australia (australia)          |   ❌   |   ✔    |
-|        Bukovina (bootcamp_acr)         |   ❌   |   ✔    |
+|       Archipelago (archipelago)        |   ❌   |   ✔    | 
+|         Australia (australia)          |   ❌   |   ✔    | 
+|        Bukovina (bootcamp_acr)         |   ❌   |   ✔    | 
 |        Bystrica (woodland_acr)         |   ✔    |   ✔    |
 |       Cam Lao Nam (cam_lao_nam)        |   ✔    |   ✔    |
 |   Chernarus 2020 (cup_chernarus_a3)    |   ✔    |   ✔    |
 |      Chernarus Autumn (chernarus)      |   ✔    |   ✔    |
-|   Chernarus Isles (chernarus_isles)    |   ❌   |   ✔    |
+|   Chernarus Isles (chernarus_isles)    |   ❌   |   ✔    | 
 |  Chernarus Summer (chernarus_summer)   |   ✔    |   ✔    |
 |  Chernarus Winter (chernarus_winter)   |   ✔    |   ✔    |
-|           Desert (desert_e)            |   ❌   |   ✔    |
+|           Desert (desert_e)            |   ❌   |   ✔    | 
 |     Desert Island (desert_island)      |   ✔    |   ✔    |
-|         Dingor Island (dingor)         |   ❌   |   ✔    |
+|         Dingor Island (dingor)         |   ❌   |   ✔    | 
 |             Everon (eden)              |   ❌   |   ✔    |
 |          Fallujah (fallujah)           |   ✔    |   ✔    |
 |        G.O.S Al Rayak (pja310)         |   ❌   |   ✔    |
 |            Gabreta (stozec)            |   ❌   |   ✔    |
 |         Isla Abramia (abramia)         |   ❌   |   ✔    |
 |        Isla Duala (isladuala3)         |   ❌   |   ✔    |
+|         Khe Sanh (vn_khe_sanh)         |   ❌   |   ✔    |
 |            Kolgujev (cain)             |   ❌   |   ✔    |
 |          Kujari (tem_kujari)           |   ✔    |   ✔    |
 |            Kunduz (kunduz)             |   ✔    |   ✔    |
