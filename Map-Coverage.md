@@ -14,7 +14,7 @@
 |           Desert (desert_e)            |   ❌   |   ✔    | 
 |     Desert Island (desert_island)      |   ✔    |   ✔    |
 |         Dingor Island (dingor)         |   ❌   |   ✔    | 
-|             Everon (eden)              |   ❌   |   ✔    |
+|             Everon (eden)              |   ❌   |   ✔    | 
 |          Fallujah (fallujah)           |   ✔    |   ✔    |
 |        G.O.S Al Rayak (pja310)         |   ❌   |   ✔    |
 |            Gabreta (stozec)            |   ❌   |   ✔    |
