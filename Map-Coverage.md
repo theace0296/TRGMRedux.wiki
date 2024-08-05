@@ -13,8 +13,8 @@
 |  Chernarus Winter (chernarus_winter)   |   ✔    |   ✔    |
 |           Desert (desert_e)            |   ❌   |   ✔    | 
 |     Desert Island (desert_island)      |   ✔    |   ✔    |
-|         Dingor Island (dingor)         |   ❌   |   ✔    | 
-|             Everon (eden)              |   ❌   |   ✔    | 
+|         Dingor Island (dingor)         |   ❌   |   ✔    |
+|             Everon (eden)              |   ❌   |   ✔    |
 |          Fallujah (fallujah)           |   ✔    |   ✔    |
 |        G.O.S Al Rayak (pja310)         |   ❌   |   ✔    |
 |            Gabreta (stozec)            |   ❌   |   ✔    |
@@ -46,6 +46,12 @@
 |   Takistan Mountains (mountains_acr)   |   ❌   |   ✔    |
 |             Tanoa (tanoa)              |   ✔    |   ✔    |
 |       Tembelan Island (tembelan)       |   ❌   |   ✔    |
+|           UNKNOWN (dakrong)            |   ❌   |   ✔    |
+|         UNKNOWN (juju_sahatra)         |   ❌   |   ✔    |
+|           UNKNOWN (rungsat)            |   ❌   |   ✔    |
+|         UNKNOWN (sefrouramal)          |   ❌   |   ✔    |
+|        UNKNOWN (urx_jnd_balong)        |   ❌   |   ✔    |
+|        UNKNOWN (urx_jnd_dakpek)        |   ❌   |   ✔    |
 |       United Sahrani (sara_dbe1)       |   ❌   |   ✔    |
 |              Utes (utes)               |   ✔    |   ✔    |
 |            Virolahti (vt7)             |   ✔    |   ✔    |
